@@ -1,0 +1,1072 @@
+{
+  "dataset": {
+    "source": "https://doi.org/10.5281/zenodo.10895837",
+    "split_seed": 596,
+    "recordings": 141,
+    "raw_annotation_rows": 53509,
+    "raw_ebird_codes": 76,
+    "unidentified_windows": 636,
+    "species": [
+      {
+        "code": "rebnut",
+        "name": "Red-breasted Nuthatch"
+      },
+      {
+        "code": "pacwre1",
+        "name": "Pacific Wren"
+      },
+      {
+        "code": "herthr",
+        "name": "Hermit Thrush"
+      },
+      {
+        "code": "gockin",
+        "name": "Golden-crowned Kinglet"
+      },
+      {
+        "code": "pasfly",
+        "name": "Pacific-slope Flycatcher"
+      },
+      {
+        "code": "swathr",
+        "name": "Swainson's Thrush"
+      },
+      {
+        "code": "brncre",
+        "name": "Brown Creeper"
+      },
+      {
+        "code": "chbchi",
+        "name": "Chestnut-backed Chickadee"
+      }
+    ],
+    "partitions": {
+      "train": {
+        "sites": 99,
+        "clips": 14850,
+        "positive_counts": [
+          1650,
+          1640,
+          1245,
+          945,
+          873,
+          893,
+          922,
+          897
+        ],
+        "multiple_target_species": 1885,
+        "no_target_species": 8023
+      },
+      "validation": {
+        "sites": 21,
+        "clips": 3150,
+        "positive_counts": [
+          321,
+          241,
+          234,
+          169,
+          194,
+          192,
+          214,
+          167
+        ],
+        "multiple_target_species": 314,
+        "no_target_species": 1749
+      },
+      "test": {
+        "sites": 21,
+        "clips": 3150,
+        "positive_counts": [
+          439,
+          374,
+          236,
+          233,
+          276,
+          171,
+          102,
+          171
+        ],
+        "multiple_target_species": 433,
+        "no_target_species": 1630
+      }
+    },
+    "top_eligible": [
+      {
+        "code": "rebnut",
+        "name": "Red-breasted Nuthatch",
+        "clips": 2410,
+        "sites": 55
+      },
+      {
+        "code": "pacwre1",
+        "name": "Pacific Wren",
+        "clips": 2255,
+        "sites": 40
+      },
+      {
+        "code": "herthr",
+        "name": "Hermit Thrush",
+        "clips": 1715,
+        "sites": 40
+      },
+      {
+        "code": "gockin",
+        "name": "Golden-crowned Kinglet",
+        "clips": 1347,
+        "sites": 34
+      },
+      {
+        "code": "pasfly",
+        "name": "Pacific-slope Flycatcher",
+        "clips": 1343,
+        "sites": 35
+      },
+      {
+        "code": "swathr",
+        "name": "Swainson's Thrush",
+        "clips": 1256,
+        "sites": 20
+      },
+      {
+        "code": "brncre",
+        "name": "Brown Creeper",
+        "clips": 1238,
+        "sites": 40
+      },
+      {
+        "code": "chbchi",
+        "name": "Chestnut-backed Chickadee",
+        "clips": 1235,
+        "sites": 51
+      },
+      {
+        "code": "westan",
+        "name": "Western Tanager",
+        "clips": 1072,
+        "sites": 28
+      },
+      {
+        "code": "daejun",
+        "name": "Dark-eyed Junco",
+        "clips": 808,
+        "sites": 26
+      },
+      {
+        "code": "varthr",
+        "name": "Varied Thrush",
+        "clips": 701,
+        "sites": 32
+      },
+      {
+        "code": "amerob",
+        "name": "American Robin",
+        "clips": 294,
+        "sites": 22
+      },
+      {
+        "code": "stejay",
+        "name": "Steller's Jay",
+        "clips": 290,
+        "sites": 28
+      },
+      {
+        "code": "mouqua",
+        "name": "Mountain Quail",
+        "clips": 262,
+        "sites": 14
+      },
+      {
+        "code": "norfli",
+        "name": "Northern Flicker",
+        "clips": 221,
+        "sites": 21
+      }
+    ],
+    "source_audio_formats": [
+      {
+        "sample_rate": 32000,
+        "channels": 1,
+        "samples": 9600000
+      },
+      {
+        "sample_rate": 32000,
+        "channels": 2,
+        "samples": 9600000
+      }
+    ],
+    "mean": -12.973559877824654,
+    "std": 2.719045164163749
+  },
+  "device": "cuda",
+  "epochs": 24,
+  "batch_size": 32,
+  "seed": 596,
+  "original": {
+    "epochs": 23,
+    "val_macro_f1": 0.6220372133319519,
+    "parameters": 165296,
+    "test": {
+      "original": {
+        "macro_precision": 0.6350919677610642,
+        "macro_recall": 0.600100174850326,
+        "macro_f1": 0.5766773073179149,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.926829268292683,
+            "recall": 0.4328018223234624,
+            "f1": 0.5900621118012422,
+            "tp": 190,
+            "fp": 15,
+            "fn": 249,
+            "support": 439,
+            "threshold": 0.85
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.8659217877094972,
+            "recall": 0.4144385026737968,
+            "f1": 0.5605786618444847,
+            "tp": 155,
+            "fp": 24,
+            "fn": 219,
+            "support": 374,
+            "threshold": 0.85
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.44886363636363635,
+            "recall": 0.3347457627118644,
+            "f1": 0.38349514563106796,
+            "tp": 79,
+            "fp": 97,
+            "fn": 157,
+            "support": 236,
+            "threshold": 0.15
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.5874587458745875,
+            "recall": 0.7639484978540773,
+            "f1": 0.664179104477612,
+            "tp": 178,
+            "fp": 125,
+            "fn": 55,
+            "support": 233,
+            "threshold": 0.3
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.8862559241706162,
+            "recall": 0.677536231884058,
+            "f1": 0.7679671457905544,
+            "tp": 187,
+            "fp": 24,
+            "fn": 89,
+            "support": 276,
+            "threshold": 0.4
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.5872340425531914,
+            "recall": 0.8070175438596491,
+            "f1": 0.6798029556650246,
+            "tp": 138,
+            "fp": 97,
+            "fn": 33,
+            "support": 171,
+            "threshold": 0.2
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.2454212454212454,
+            "recall": 0.6568627450980392,
+            "f1": 0.35733333333333334,
+            "tp": 67,
+            "fp": 206,
+            "fn": 35,
+            "support": 102,
+            "threshold": 0.15
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.5327510917030568,
+            "recall": 0.7134502923976608,
+            "f1": 0.61,
+            "tp": 122,
+            "fp": 107,
+            "fn": 49,
+            "support": 171,
+            "threshold": 0.3
+          }
+        ]
+      },
+      "20": {
+        "macro_precision": 0.6125050856347826,
+        "macro_recall": 0.5406664130529243,
+        "macro_f1": 0.5346344536628862,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.9435897435897436,
+            "recall": 0.4191343963553531,
+            "f1": 0.580441640378549,
+            "tp": 184,
+            "fp": 11,
+            "fn": 255,
+            "support": 439,
+            "threshold": 0.85
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.8853503184713376,
+            "recall": 0.3716577540106952,
+            "f1": 0.5235404896421846,
+            "tp": 139,
+            "fp": 18,
+            "fn": 235,
+            "support": 374,
+            "threshold": 0.85
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.41040462427745666,
+            "recall": 0.3008474576271186,
+            "f1": 0.3471882640586797,
+            "tp": 71,
+            "fp": 102,
+            "fn": 165,
+            "support": 236,
+            "threshold": 0.15
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.5973154362416108,
+            "recall": 0.7639484978540773,
+            "f1": 0.6704331450094162,
+            "tp": 178,
+            "fp": 120,
+            "fn": 55,
+            "support": 233,
+            "threshold": 0.3
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.8854166666666666,
+            "recall": 0.6159420289855072,
+            "f1": 0.7264957264957265,
+            "tp": 170,
+            "fp": 22,
+            "fn": 106,
+            "support": 276,
+            "threshold": 0.4
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.5132075471698113,
+            "recall": 0.7953216374269005,
+            "f1": 0.6238532110091743,
+            "tp": 136,
+            "fp": 129,
+            "fn": 35,
+            "support": 171,
+            "threshold": 0.2
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.13709677419354838,
+            "recall": 0.3333333333333333,
+            "f1": 0.19428571428571428,
+            "tp": 34,
+            "fp": 214,
+            "fn": 68,
+            "support": 102,
+            "threshold": 0.15
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.5276595744680851,
+            "recall": 0.7251461988304093,
+            "f1": 0.6108374384236454,
+            "tp": 124,
+            "fp": 111,
+            "fn": 47,
+            "support": 171,
+            "threshold": 0.3
+          }
+        ]
+      },
+      "10": {
+        "macro_precision": 0.6485030148312596,
+        "macro_recall": 0.4600578232979549,
+        "macro_f1": 0.4877324651934489,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.9745222929936306,
+            "recall": 0.34851936218678814,
+            "f1": 0.5134228187919463,
+            "tp": 153,
+            "fp": 4,
+            "fn": 286,
+            "support": 439,
+            "threshold": 0.85
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.9868421052631579,
+            "recall": 0.20053475935828877,
+            "f1": 0.3333333333333333,
+            "tp": 75,
+            "fp": 1,
+            "fn": 299,
+            "support": 374,
+            "threshold": 0.85
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.4968152866242038,
+            "recall": 0.3305084745762712,
+            "f1": 0.3969465648854962,
+            "tp": 78,
+            "fp": 79,
+            "fn": 158,
+            "support": 236,
+            "threshold": 0.15
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.7791666666666667,
+            "recall": 0.8025751072961373,
+            "f1": 0.7906976744186046,
+            "tp": 187,
+            "fp": 53,
+            "fn": 46,
+            "support": 233,
+            "threshold": 0.3
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.922077922077922,
+            "recall": 0.5144927536231884,
+            "f1": 0.6604651162790698,
+            "tp": 142,
+            "fp": 12,
+            "fn": 134,
+            "support": 276,
+            "threshold": 0.4
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.41522491349480967,
+            "recall": 0.7017543859649122,
+            "f1": 0.5217391304347826,
+            "tp": 120,
+            "fp": 169,
+            "fn": 51,
+            "support": 171,
+            "threshold": 0.2
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.035175879396984924,
+            "recall": 0.06862745098039216,
+            "f1": 0.046511627906976744,
+            "tp": 7,
+            "fp": 192,
+            "fn": 95,
+            "support": 102,
+            "threshold": 0.15
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.5781990521327014,
+            "recall": 0.7134502923976608,
+            "f1": 0.6387434554973822,
+            "tp": 122,
+            "fp": 89,
+            "fn": 49,
+            "support": 171,
+            "threshold": 0.3
+          }
+        ]
+      },
+      "0": {
+        "macro_precision": 0.6100301241098611,
+        "macro_recall": 0.2835970142904752,
+        "macro_f1": 0.35975867746259993,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 1.0,
+            "recall": 0.07972665148063782,
+            "f1": 0.14767932489451477,
+            "tp": 35,
+            "fp": 0,
+            "fn": 404,
+            "support": 439,
+            "threshold": 0.85
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 374,
+            "support": 374,
+            "threshold": 0.85
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.6666666666666666,
+            "recall": 0.1864406779661017,
+            "f1": 0.2913907284768212,
+            "tp": 44,
+            "fp": 22,
+            "fn": 192,
+            "support": 236,
+            "threshold": 0.15
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.9520958083832335,
+            "recall": 0.6824034334763949,
+            "f1": 0.795,
+            "tp": 159,
+            "fp": 8,
+            "fn": 74,
+            "support": 233,
+            "threshold": 0.3
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.9779411764705882,
+            "recall": 0.48188405797101447,
+            "f1": 0.6456310679611651,
+            "tp": 133,
+            "fp": 3,
+            "fn": 143,
+            "support": 276,
+            "threshold": 0.4
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.36477987421383645,
+            "recall": 0.3391812865497076,
+            "f1": 0.3515151515151515,
+            "tp": 58,
+            "fp": 101,
+            "fn": 113,
+            "support": 171,
+            "threshold": 0.2
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.037037037037037035,
+            "recall": 0.0196078431372549,
+            "f1": 0.02564102564102564,
+            "tp": 2,
+            "fp": 52,
+            "fn": 100,
+            "support": 102,
+            "threshold": 0.15
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.8817204301075269,
+            "recall": 0.47953216374269003,
+            "f1": 0.6212121212121212,
+            "tp": 82,
+            "fp": 11,
+            "fn": 89,
+            "support": 171,
+            "threshold": 0.3
+          }
+        ]
+      }
+    }
+  },
+  "augmented": {
+    "epochs": 12,
+    "val_macro_f1": 0.662259742509669,
+    "parameters": 165296,
+    "test": {
+      "original": {
+        "macro_precision": 0.724151211697553,
+        "macro_recall": 0.6472483013889004,
+        "macro_f1": 0.6608539498078136,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.8754208754208754,
+            "recall": 0.592255125284738,
+            "f1": 0.7065217391304348,
+            "tp": 260,
+            "fp": 37,
+            "fn": 179,
+            "support": 439,
+            "threshold": 0.7
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.7867647058823529,
+            "recall": 0.5721925133689839,
+            "f1": 0.6625386996904025,
+            "tp": 214,
+            "fp": 58,
+            "fn": 160,
+            "support": 374,
+            "threshold": 0.7
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.6325581395348837,
+            "recall": 0.576271186440678,
+            "f1": 0.6031042128603105,
+            "tp": 136,
+            "fp": 79,
+            "fn": 100,
+            "support": 236,
+            "threshold": 0.35
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.9308176100628931,
+            "recall": 0.6351931330472103,
+            "f1": 0.7551020408163265,
+            "tp": 148,
+            "fp": 11,
+            "fn": 85,
+            "support": 233,
+            "threshold": 0.55
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.9082125603864735,
+            "recall": 0.6811594202898551,
+            "f1": 0.7784679089026915,
+            "tp": 188,
+            "fp": 19,
+            "fn": 88,
+            "support": 276,
+            "threshold": 0.8
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.5918367346938775,
+            "recall": 0.847953216374269,
+            "f1": 0.6971153846153846,
+            "tp": 145,
+            "fp": 100,
+            "fn": 26,
+            "support": 171,
+            "threshold": 0.45
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.2948717948717949,
+            "recall": 0.6764705882352942,
+            "f1": 0.4107142857142857,
+            "tp": 69,
+            "fp": 165,
+            "fn": 33,
+            "support": 102,
+            "threshold": 0.25
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.7727272727272727,
+            "recall": 0.5964912280701754,
+            "f1": 0.6732673267326733,
+            "tp": 102,
+            "fp": 30,
+            "fn": 69,
+            "support": 171,
+            "threshold": 0.75
+          }
+        ]
+      },
+      "20": {
+        "macro_precision": 0.708293640191463,
+        "macro_recall": 0.6353032758696592,
+        "macro_f1": 0.648441656871678,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.8793103448275862,
+            "recall": 0.5808656036446469,
+            "f1": 0.6995884773662552,
+            "tp": 255,
+            "fp": 35,
+            "fn": 184,
+            "support": 439,
+            "threshold": 0.7
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.7938931297709924,
+            "recall": 0.5561497326203209,
+            "f1": 0.6540880503144654,
+            "tp": 208,
+            "fp": 54,
+            "fn": 166,
+            "support": 374,
+            "threshold": 0.7
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.6214953271028038,
+            "recall": 0.5635593220338984,
+            "f1": 0.5911111111111111,
+            "tp": 133,
+            "fp": 81,
+            "fn": 103,
+            "support": 236,
+            "threshold": 0.35
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.9156626506024096,
+            "recall": 0.6523605150214592,
+            "f1": 0.7619047619047619,
+            "tp": 152,
+            "fp": 14,
+            "fn": 81,
+            "support": 233,
+            "threshold": 0.55
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.8952380952380953,
+            "recall": 0.6811594202898551,
+            "f1": 0.7736625514403292,
+            "tp": 188,
+            "fp": 22,
+            "fn": 88,
+            "support": 276,
+            "threshold": 0.8
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.549618320610687,
+            "recall": 0.8421052631578947,
+            "f1": 0.6651270207852193,
+            "tp": 144,
+            "fp": 118,
+            "fn": 27,
+            "support": 171,
+            "threshold": 0.45
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.273542600896861,
+            "recall": 0.5980392156862745,
+            "f1": 0.37538461538461537,
+            "tp": 61,
+            "fp": 162,
+            "fn": 41,
+            "support": 102,
+            "threshold": 0.25
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.7375886524822695,
+            "recall": 0.6081871345029239,
+            "f1": 0.6666666666666666,
+            "tp": 104,
+            "fp": 37,
+            "fn": 67,
+            "support": 171,
+            "threshold": 0.75
+          }
+        ]
+      },
+      "10": {
+        "macro_precision": 0.7077977312339443,
+        "macro_recall": 0.6076585287688344,
+        "macro_f1": 0.6289666979645369,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.8909774436090225,
+            "recall": 0.5398633257403189,
+            "f1": 0.6723404255319149,
+            "tp": 237,
+            "fp": 29,
+            "fn": 202,
+            "support": 439,
+            "threshold": 0.7
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.8158995815899581,
+            "recall": 0.5213903743315508,
+            "f1": 0.636215334420881,
+            "tp": 195,
+            "fp": 44,
+            "fn": 179,
+            "support": 374,
+            "threshold": 0.7
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.6285714285714286,
+            "recall": 0.559322033898305,
+            "f1": 0.5919282511210763,
+            "tp": 132,
+            "fp": 78,
+            "fn": 104,
+            "support": 236,
+            "threshold": 0.35
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.9483870967741935,
+            "recall": 0.630901287553648,
+            "f1": 0.7577319587628866,
+            "tp": 147,
+            "fp": 8,
+            "fn": 86,
+            "support": 233,
+            "threshold": 0.55
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.9043062200956937,
+            "recall": 0.6847826086956522,
+            "f1": 0.7793814432989691,
+            "tp": 189,
+            "fp": 20,
+            "fn": 87,
+            "support": 276,
+            "threshold": 0.8
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.4657534246575342,
+            "recall": 0.7953216374269005,
+            "f1": 0.5874730021598272,
+            "tp": 136,
+            "fp": 156,
+            "fn": 35,
+            "support": 171,
+            "threshold": 0.45
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.2290748898678414,
+            "recall": 0.5098039215686274,
+            "f1": 0.3161094224924012,
+            "tp": 52,
+            "fp": 175,
+            "fn": 50,
+            "support": 102,
+            "threshold": 0.25
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.7794117647058824,
+            "recall": 0.6198830409356725,
+            "f1": 0.6905537459283387,
+            "tp": 106,
+            "fp": 30,
+            "fn": 65,
+            "support": 171,
+            "threshold": 0.75
+          }
+        ]
+      },
+      "0": {
+        "macro_precision": 0.6598261480269664,
+        "macro_recall": 0.4564101098903764,
+        "macro_f1": 0.5223207112564778,
+        "per_species": [
+          {
+            "code": "rebnut",
+            "name": "Red-breasted Nuthatch",
+            "precision": 0.8341463414634146,
+            "recall": 0.3895216400911162,
+            "f1": 0.531055900621118,
+            "tp": 171,
+            "fp": 34,
+            "fn": 268,
+            "support": 439,
+            "threshold": 0.7
+          },
+          {
+            "code": "pacwre1",
+            "name": "Pacific Wren",
+            "precision": 0.8701923076923077,
+            "recall": 0.4839572192513369,
+            "f1": 0.6219931271477663,
+            "tp": 181,
+            "fp": 27,
+            "fn": 193,
+            "support": 374,
+            "threshold": 0.7
+          },
+          {
+            "code": "herthr",
+            "name": "Hermit Thrush",
+            "precision": 0.49696969696969695,
+            "recall": 0.3474576271186441,
+            "f1": 0.4089775561097257,
+            "tp": 82,
+            "fp": 83,
+            "fn": 154,
+            "support": 236,
+            "threshold": 0.35
+          },
+          {
+            "code": "gockin",
+            "name": "Golden-crowned Kinglet",
+            "precision": 0.9624060150375939,
+            "recall": 0.5493562231759657,
+            "f1": 0.6994535519125683,
+            "tp": 128,
+            "fp": 5,
+            "fn": 105,
+            "support": 233,
+            "threshold": 0.55
+          },
+          {
+            "code": "pasfly",
+            "name": "Pacific-slope Flycatcher",
+            "precision": 0.8851674641148325,
+            "recall": 0.6702898550724637,
+            "f1": 0.7628865979381443,
+            "tp": 185,
+            "fp": 24,
+            "fn": 91,
+            "support": 276,
+            "threshold": 0.8
+          },
+          {
+            "code": "swathr",
+            "name": "Swainson's Thrush",
+            "precision": 0.34797297297297297,
+            "recall": 0.6023391812865497,
+            "f1": 0.4411134903640257,
+            "tp": 103,
+            "fp": 193,
+            "fn": 68,
+            "support": 171,
+            "threshold": 0.45
+          },
+          {
+            "code": "brncre",
+            "name": "Brown Creeper",
+            "precision": 0.013333333333333334,
+            "recall": 0.029411764705882353,
+            "f1": 0.01834862385321101,
+            "tp": 3,
+            "fp": 222,
+            "fn": 99,
+            "support": 102,
+            "threshold": 0.25
+          },
+          {
+            "code": "chbchi",
+            "name": "Chestnut-backed Chickadee",
+            "precision": 0.868421052631579,
+            "recall": 0.5789473684210527,
+            "f1": 0.6947368421052632,
+            "tp": 99,
+            "fp": 15,
+            "fn": 72,
+            "support": 171,
+            "threshold": 0.75
+          }
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "original": {
+      "delta_macro_f1": 0.08417664248989876,
+      "site_bootstrap_95ci": [
+        0.010399958448513979,
+        0.1412801825751716
+      ]
+    },
+    "20": {
+      "delta_macro_f1": 0.11380720320879179,
+      "site_bootstrap_95ci": [
+        0.021132149033166858,
+        0.1951234959507333
+      ]
+    },
+    "10": {
+      "delta_macro_f1": 0.14123423277108793,
+      "site_bootstrap_95ci": [
+        0.034071117266918687,
+        0.239183809942969
+      ]
+    },
+    "0": {
+      "delta_macro_f1": 0.1625620337938779,
+      "site_bootstrap_95ci": [
+        0.07097528844590782,
+        0.24703631495728232
+      ]
+    }
+  }
+}

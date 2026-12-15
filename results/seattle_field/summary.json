@@ -1,0 +1,76 @@
+{
+  "checkpoint_sha256": {
+    "original": "bf19b489fc0f41d1ea4fec3e0845f8b68c87ccefdde376013ecd7029714f0f46",
+    "augmented": "449084ece6c2b7d99d995c5884c808965c05f2053279562ad8478b908f2e17a7"
+  },
+  "results": [
+    {
+      "model": "original",
+      "group": "Seattle park or greenspace",
+      "recordings": 19,
+      "subject_detected": 12,
+      "subject_top_score": 7
+    },
+    {
+      "model": "original",
+      "group": "All labeled target recordings",
+      "recordings": 30,
+      "subject_detected": 17,
+      "subject_top_score": 10
+    },
+    {
+      "model": "original",
+      "group": "Other Seattle",
+      "recordings": 9,
+      "subject_detected": 4,
+      "subject_top_score": 2
+    },
+    {
+      "model": "original",
+      "group": "Nearby park",
+      "recordings": 2,
+      "subject_detected": 1,
+      "subject_top_score": 1
+    },
+    {
+      "model": "original",
+      "group": "Outside model taxonomy",
+      "recordings": 6,
+      "any_target_flagged": 6
+    },
+    {
+      "model": "augmented",
+      "group": "Seattle park or greenspace",
+      "recordings": 19,
+      "subject_detected": 16,
+      "subject_top_score": 12
+    },
+    {
+      "model": "augmented",
+      "group": "All labeled target recordings",
+      "recordings": 30,
+      "subject_detected": 21,
+      "subject_top_score": 17
+    },
+    {
+      "model": "augmented",
+      "group": "Other Seattle",
+      "recordings": 9,
+      "subject_detected": 4,
+      "subject_top_score": 4
+    },
+    {
+      "model": "augmented",
+      "group": "Nearby park",
+      "recordings": 2,
+      "subject_detected": 1,
+      "subject_top_score": 1
+    },
+    {
+      "model": "augmented",
+      "group": "Outside model taxonomy",
+      "recordings": 6,
+      "any_target_flagged": 6
+    }
+  ]
+}

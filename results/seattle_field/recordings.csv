@@ -1,0 +1,37 @@
+file,group,site,date,expected_code,species,observation_url,sound_id,license,credit
+inat_297967588.wav,Seattle park or greenspace,Discovery Park,2025-07-03,rebnut,Red-breasted Nuthatch,https://www.inaturalist.org/observations/297967588,1568628,cc-by-nc,"(c) Joe MDO, some rights reserved (CC BY-NC)"
+inat_124504705.wav,Seattle park or greenspace,Discovery Park,2022-05-07,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/124504705,489161,cc-by,"(c) Sydney Gerig, some rights reserved (CC BY)"
+inat_73088710.wav,Seattle park or greenspace,Discovery Park,2021-04-03,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/73088710,182708,cc-by,"(c) Sydney Gerig, some rights reserved (CC BY)"
+inat_124493506.wav,Seattle park or greenspace,Discovery Park,2022-06-04,gockin,Golden-crowned Kinglet,https://www.inaturalist.org/observations/124493506,489050,cc-by,"(c) Sydney Gerig, some rights reserved (CC BY)"
+inat_224427546.wav,Seattle park or greenspace,Discovery Park,2024-06-17,pasfly,Western Flycatcher,https://www.inaturalist.org/observations/224427546,1104789,cc0,no rights reserved
+inat_169626161.wav,Seattle park or greenspace,Discovery Park,2023-06-26,pasfly,Western Flycatcher,https://www.inaturalist.org/observations/169626161,752190,cc-by-nc,"(c) Michael Long, some rights reserved (CC BY-NC)"
+inat_117551084.wav,Seattle park or greenspace,Discovery Park,2022-05-15,brncre,Brown Creeper,https://www.inaturalist.org/observations/117551084,442437,cc-by,"(c) Sydney Gerig, some rights reserved (CC BY)"
+inat_297967587.wav,Seattle park or greenspace,Discovery Park,2025-07-03,chbchi,Chestnut-backed Chickadee,https://www.inaturalist.org/observations/297967587,1568630,cc-by-nc,"(c) Joe MDO, some rights reserved (CC BY-NC)"
+inat_120427130.wav,Seattle park or greenspace,Discovery Park,2022-06-05,swathr,Swainson's Thrush,https://www.inaturalist.org/observations/120427130,462756,cc-by,"(c) Peter Abrahamsen, some rights reserved (CC BY)"
+inat_204435993.wav,Seattle park or greenspace,Seward Park,2024-03-29,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/204435993,944175,cc0,no rights reserved
+inat_102363738.wav,Seattle park or greenspace,Ravenna Park,2021-12-02,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/102363738,334853,cc-by-nc,"(c) shihv, some rights reserved (CC BY-NC)"
+inat_188603662.wav,Seattle park or greenspace,Ravenna Park,2023-10-22,gockin,Golden-crowned Kinglet,https://www.inaturalist.org/observations/188603662,835399,cc-by-nc,"(c) vitamin-j, some rights reserved (CC BY-NC)"
+inat_100541282.wav,Seattle park or greenspace,Ravenna Park,2021-11-07,gockin,Golden-crowned Kinglet,https://www.inaturalist.org/observations/100541282,326862,cc-by-nc,"(c) shihv, some rights reserved (CC BY-NC)"
+inat_122759996.wav,Seattle park or greenspace,Ravenna Park,2022-06-20,swathr,Swainson's Thrush,https://www.inaturalist.org/observations/122759996,478031,cc-by-nc,"(c) Zarek, some rights reserved (CC BY-NC)"
+inat_124952953.wav,Seattle park or greenspace,Carkeek Park,2022-07-05,swathr,Swainson's Thrush,https://www.inaturalist.org/observations/124952953,492023,cc-by-nc,"(c) Zarek, some rights reserved (CC BY-NC)"
+inat_205322868.wav,Seattle park or greenspace,Schmitz Preserve Park,2024-04-03,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/205322868,952566,cc-by-nc,"(c) MinewsZelda, some rights reserved (CC BY-NC)"
+inat_210382000.wav,Seattle park or greenspace,North Beach Park,2024-04-27,chbchi,Chestnut-backed Chickadee,https://www.inaturalist.org/observations/210382000,992272,cc-by-nc,"(c) pfuite, some rights reserved (CC BY-NC)"
+inat_124500982.wav,Seattle park or greenspace,Llandover Woods Greenspace,2022-06-20,brncre,Brown Creeper,https://www.inaturalist.org/observations/124500982,489133,cc-by,"(c) Sydney Gerig, some rights reserved (CC BY)"
+inat_413169844.wav,Seattle park or greenspace,Seattle Waterfront Loop Trail,2026-11-05,gockin,Golden-crowned Kinglet,https://www.inaturalist.org/observations/413169844,2221325,cc-by-nc,"(c) orionlee01, some rights reserved (CC BY-NC)"
+inat_399592273.wav,Other Seattle,Seattle neighborhoods,2026-09-12,rebnut,Red-breasted Nuthatch,https://www.inaturalist.org/observations/399592273,2156359,cc0,no rights reserved
+inat_176327948.wav,Other Seattle,Seattle neighborhoods,2023-07-31,rebnut,Red-breasted Nuthatch,https://www.inaturalist.org/observations/176327948,784166,cc-by-nc,"(c) Laurel J. Ramseyer, some rights reserved (CC BY-NC)"
+inat_257636303.wav,Other Seattle,Seattle neighborhoods,2025-01-06,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/257636303,1281160,cc-by,"(c) Zachary M.C., some rights reserved (CC BY)"
+inat_249547394.wav,Other Seattle,Seattle neighborhoods,2024-10-28,gockin,Golden-crowned Kinglet,https://www.inaturalist.org/observations/249547394,1240138,cc-by,"(c) Zachary M.C., some rights reserved (CC BY)"
+inat_384007847.wav,Other Seattle,Seattle neighborhoods,2026-07-22,pasfly,Western Flycatcher,https://www.inaturalist.org/observations/384007847,2083411,cc-by-nc,"(c) emmettchk, some rights reserved (CC BY-NC)"
+inat_246098945.wav,Other Seattle,Seattle neighborhoods,2024-10-06,brncre,Brown Creeper,https://www.inaturalist.org/observations/246098945,1223990,cc-by,"(c) Zachary M.C., some rights reserved (CC BY)"
+inat_265240377.wav,Other Seattle,Seattle neighborhoods,2025-03-13,chbchi,Chestnut-backed Chickadee,https://www.inaturalist.org/observations/265240377,1333619,cc-by,"(c) Zachary M.C., some rights reserved (CC BY)"
+inat_143502389.wav,Other Seattle,Seattle neighborhoods,2022-12-02,herthr,Hermit Thrush,https://www.inaturalist.org/observations/143502389,569315,cc-by-nc,"(c) moiradht, some rights reserved (CC BY-NC)"
+inat_28710340.wav,Other Seattle,Seattle neighborhoods,2019-07-11,swathr,Swainson's Thrush,https://www.inaturalist.org/observations/28710340,43472,cc0,no rights reserved
+inat_188298350.wav,Nearby park,"Saint Edward State Park, Kenmore",2023-10-20,chbchi,Chestnut-backed Chickadee,https://www.inaturalist.org/observations/188298350,834126,cc-by-nc,"(c) Remington Tengs Jackson, some rights reserved (CC BY-NC)"
+inat_370733255.wav,Nearby park,"Orchard Loop, Kenmore",2026-06-11,pacwre1,Pacific Wren,https://www.inaturalist.org/observations/370733255,2016312,cc0,no rights reserved
+inat_397978072.wav,Outside model taxonomy,Discovery Park,2026-09-06,,Black-capped Chickadee,https://www.inaturalist.org/observations/397978072,2149407,cc-by-nc,"(c) orionlee01, some rights reserved (CC BY-NC)"
+inat_397975857.wav,Outside model taxonomy,Discovery Park,2026-09-06,,Common Raven,https://www.inaturalist.org/observations/397975857,2149397,cc-by-nc,"(c) orionlee01, some rights reserved (CC BY-NC)"
+inat_382335043.wav,Outside model taxonomy,Washington Park Arboretum,2026-07-17,,Black-capped Chickadee,https://www.inaturalist.org/observations/382335043,2076164,cc-by-nc,"(c) maplesandcrows34, some rights reserved (CC BY-NC)"
+inat_379597793.wav,Outside model taxonomy,Schmitz Preserve Park,2026-07-08,,Barred Owl,https://www.inaturalist.org/observations/379597793,2063472,cc-by-nc,"(c) Stypnzelda, some rights reserved (CC BY-NC)"
+inat_412893285.wav,Outside model taxonomy,Seattle Waterfront Loop Trail,2026-11-04,,Belted Kingfisher,https://www.inaturalist.org/observations/412893285,2219816,cc0,no rights reserved
+inat_410029390.wav,Outside model taxonomy,University of Washington,2025-07-24,,American Crow,https://www.inaturalist.org/observations/410029390,2204962,cc-by-nc,"(c) qa2637, some rights reserved (CC BY-NC)"

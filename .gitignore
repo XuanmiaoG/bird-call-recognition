@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+data/*
+!data/.gitkeep
+features/
+checkpoints/*.pt
+results/demo_predictions.csv
+*.log
+.presentation_build/
+presentation/
+presentation.zip
+runs/
+!checkpoints/augmented_cnn.pt
+!checkpoints/original_cnn.pt
