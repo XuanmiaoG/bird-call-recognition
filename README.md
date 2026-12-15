@@ -6,7 +6,7 @@ A forest recorder can run for hours. This project flags two-second windows where
 
 ## Run the demo on CPU
 
-Use Python 3.12 and Git. The sample audio is included. The pretrained weights are pending recovery from the training server. The demo requires the augmented checkpoint described below. No dataset download or GPU is needed for inference.
+Use Python 3.12 and Git. The sample audio and both trained models are included in the repository. No dataset download or GPU is needed for inference.
 
 ```bash
 git clone https://github.com/XuanmiaoG/bird-call-recognition.git
@@ -18,7 +18,7 @@ python -m pip install -r requirements.txt
 
 On Windows, create the environment with `py -3.12 -m venv .venv` and activate it in PowerShell with `.venv\Scripts\Activate.ps1`. Run all module commands from the repository root.
 
-After placing the trained model at `checkpoints/augmented_cnn.pt`, run the demo.
+Run the demo from the repository root.
 
 ```bash
 python -m demo.demo
@@ -26,7 +26,7 @@ python -m demo.demo
 
 ### Expected output
 
-The default [six-second sample](demo/sample.wav) comes from a held-out forest site. The annotation identifies a Hermit Thrush in the middle window. The console shows model predictions, which can differ from the annotation.
+The default [six-second sample](demo/sample.wav) comes from a held-out forest site. The annotation identifies a Hermit Thrush in the middle window. The console shows model predictions. With the noise-trained model, no target species is detected in any of the three windows, so the annotated Hermit Thrush is missed.
 
 For the Seward Park example below, the A6000 noise-trained model scored Pacific Wren at 0.973, 0.982 and 0.901 in consecutive windows. All three scores exceed its 0.70 cutoff.
 
@@ -43,8 +43,8 @@ python -m unittest discover -s tests -v
 
 | Checkpoint | Local path | Best epoch | Validation macro F1 |
 |---|---|---:|---:|
-| Original CNN | `checkpoints/original_cnn.pt` | 23 | 0.622 |
-| Noise-trained CNN | `checkpoints/augmented_cnn.pt` | 12 | 0.662 |
+| [Original CNN](https://github.com/XuanmiaoG/bird-call-recognition/raw/refs/heads/main/checkpoints/original_cnn.pt) | `checkpoints/original_cnn.pt` | 23 | 0.622 |
+| [Noise-trained CNN](https://github.com/XuanmiaoG/bird-call-recognition/raw/refs/heads/main/checkpoints/augmented_cnn.pt) | `checkpoints/augmented_cnn.pt` | 12 | 0.662 |
 
 To generate the files from scratch, use the training instructions below with `--checkpoints checkpoints`. Each checkpoint stores model weights, the species order, normalization statistics and eight cutoffs. To run the baseline, add `--checkpoint checkpoints/original_cnn.pt` to the demo command. The [field evaluation summary](results/seattle_field/summary.json) records the SHA-256 hashes of both original checkpoints.
 

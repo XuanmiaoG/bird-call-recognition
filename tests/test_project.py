@@ -34,7 +34,7 @@ class BirdTests(unittest.TestCase):
         rows = predict_audio(Path("demo/sample.wav"), Path("checkpoints/augmented_cnn.pt"),
                              verbose=False)
         self.assertEqual(len(rows), 24)
-        self.assertEqual(len({(r["start_s"], r["code"]) for r in rows}), 24)
+        self.assertEqual(len({(r["start_s"], r["species_code"]) for r in rows}), 24)
         for row in rows:
             self.assertTrue(0 <= row["score"] <= 1)
             self.assertEqual(row["detected"], row["score"] >= row["threshold"])
